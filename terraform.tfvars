@@ -1,0 +1,8 @@
+aws_region           = "us-east-1"
+cluster_name         = "poc-eks-cluster"
+cluster_version      = "1.32"
+node_instance_type   = "t3.medium"
+node_desired_size    = 2
+node_min_size        = 1
+node_max_size        = 3
+argocd_chart_version = "7.8.0"
